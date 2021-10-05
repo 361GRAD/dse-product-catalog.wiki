@@ -24,3 +24,4 @@ https://github.com/361GRAD/dse-product-catalog/blob/master/src/EventListener/Sea
 
 **Export**:<br>
 Products data will be exported to a CSV File:<br>
+https://github.com/361GRAD/dse-product-catalog/blob/master/src/Model/DseProductsExport.php
