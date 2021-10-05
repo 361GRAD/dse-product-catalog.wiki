@@ -21,3 +21,6 @@ https://github.com/361GRAD/dse-product-catalog/tree/master/src/Module
 To generate the products for the search index this class will be used:<br>
 https://github.com/361GRAD/dse-product-catalog/blob/master/src/Resources/contao/config/config.php#L33
 https://github.com/361GRAD/dse-product-catalog/blob/master/src/EventListener/SearchIndexListener.php
+
+**Export**:<br>
+Products data will be exported to a CSV File:<br>
